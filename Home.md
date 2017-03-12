@@ -4,7 +4,7 @@ This is the Code for Ireland wiki... everything you need to know about Code for 
 # List of pages in this wiki
 * [How to join](https://github.com/codeforireland2/about-code-for-ireland/wiki/How-to-join)
 * [Our Toolset](https://github.com/codeforireland2/about-code-for-ireland/wiki/Our-Toolset)
-* **[Projects](https://github.com/codeforireland2/about-code-for-ireland/wiki/Projects)**
+* **[Project List](https://github.com/codeforireland2/about-code-for-ireland/wiki/Projects)**
 
 ****
 # Want to contribute?
