@@ -7,7 +7,7 @@ If you want to work with us, there are a few things you'll need access to, depen
 
 # I want to get stuck in and write some code
 * Get invited to this GitHub organisation by asking another member to invite you (or [email Mark](mailto:mark@codeforireland.com?subject=GitHub%20Signup%20your.email.address@example.com))
-* Join in the conversation on [Slack](https://codeforireland.slack.com/signup)
+* Join in the conversation on [Slack](https://codeforireland.slack.com/signup) (note, if you need to be invited [email Mark](mailto:mark@codeforireland.com?subject=Slack%20Signup%20your.email.address@example.com))
 
 # I want to contribute some other way
 * Join in the conversation on [Slack](https://codeforireland.slack.com/signup)
