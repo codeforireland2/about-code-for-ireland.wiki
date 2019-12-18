@@ -1,11 +1,11 @@
 ## Useful links
 ### Organisations
-http://www.codeforireland.com
+http://www.codeforireland.ie
 http://www.codeforeurope.eu
 
 ### Repositories
+https://github.com/codeforireland2/transparentwater_pwa_2019
 https://github.com/codeforireland2/trinkwasser
-https://github.com/codeforireland2/water_import
 
 ### Other
 https://github.com/codeforeurope
